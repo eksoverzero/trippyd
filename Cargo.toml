@@ -1,0 +1,10 @@
+[package]
+name = "trippyd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+clap = { version = "4.5.53", features = ["derive"] }
+itertools = "0.14.0"
+trippy = { version = "0.13.0", default-features = false, features = ["core", "dns"] }
