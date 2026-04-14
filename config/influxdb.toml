@@ -1,0 +1,21 @@
+#
+# InfluxDB configuration for trippyd.
+#
+# This file is referenced from trippd.toml via influxdb-config-path.
+#
+
+# The InfluxDB server URL
+url = "http://localhost:8086"
+
+# The organization name
+org = "trippyd"
+
+# The bucket name
+bucket = "trippyd"
+
+# The authentication token
+# Can reference environment variable with $ prefix: $INFLUXDB_TOKEN
+token = "trippyd"
+
+# The measurement name for hop data [default: "traceroute"]
+measurement = "traceroute"
